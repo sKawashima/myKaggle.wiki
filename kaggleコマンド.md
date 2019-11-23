@@ -1,5 +1,7 @@
 参考： [kaggle-api kaggleコマンドの使い方 - Qiita](https://qiita.com/uni-3/items/f1fdbeeddd08ca22c80f)
 
+# 設定
+
 RUN
 
 ```shell
@@ -16,4 +18,18 @@ RUN
 
 ```shell
 chmod 600 ~/.kaggle/kaggle.json
+```
+
+# Usage
+
+Download
+
+```shell
+kaggle competitions download -c コンペ名 -w
+```
+
+Upload
+
+```shell
+kaggle competitions submit -c コンペ名 -f 提出ファイル -m メッセージ
 ```
